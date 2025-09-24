@@ -1,0 +1,2 @@
+# CompetitiveProgramming-golang
+競技プログラミングでGO言語を使用する場合のテンプレートやコードです。
