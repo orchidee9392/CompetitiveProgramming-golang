@@ -1,0 +1,10 @@
+{
+    "editor.snippetSuggestions": "top",
+    "cSpell.words": [
+        "atcoder",
+        "paiza"
+    ],
+    "terminal.integrated.env.windows": {
+    "PATH": "E:\\Program Files\\QMK_MSYS\\usr\\bin;${env:PATH}"
+    }
+}
